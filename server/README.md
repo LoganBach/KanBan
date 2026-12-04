@@ -1,4 +1,4 @@
-## CPTS 489 Kanban Online Backend Server
+## Kanban Online Backend Server
 
 ### Instructions
 
