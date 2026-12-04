@@ -1,4 +1,4 @@
-## CPTS 489 Kanban Online Frontend Client
+## Kanban Online Frontend Client
 
 ### Instructions
 
